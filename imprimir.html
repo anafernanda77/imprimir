@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Reporte de Criminales</title>
+  <link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+ 
+<h1> Lista Oficial de Criminales Galácticos</h1>
+ 
+<table>
+  <thead>
+    <tr>
+      <th>Nombre</th>
+      <th>Planeta</th>
+      <th>Peligrosidad</th>
+    </tr>
+  </thead>
+  <tbody id="tabla"></tbody>
+</table>
+ 
+<button onclick="window.print()">🖨 Imprimir</button>
+ 
+<script>
+  const data = JSON.parse(localStorage.getItem('criminalesSeleccionados')) || [];
+  const tabla = document.getElementById('tabla');
+ 
+  data.forEach(c => {
+    tabla.innerHTML += `
+      <tr>
+        <td>${c.nombre}</td>
+        <td>${c.planeta}</td>
+        <td>${c.nivel}</td>
+      </tr>
+    `;
+  });
+</script>
+ 
+</body>
+</html>

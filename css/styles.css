@@ -1,0 +1,13 @@
+body {
+  background: radial-gradient(circle at top, #2c014b, #0b0014);
+  color: #ffffff;
+}
+ 
+h1 {
+  color: #d6a8ff;
+}
+ 
+.table {
+  border-radius: 10px;
+  overflow: hidden;
+}
